@@ -1,4 +1,4 @@
-2.2 WIP
+2.2 28/11/2026
 Updated Animations Merger to fix overlap issues.
 Fixed Searching.
 Updated Float Snap Mode in the BlendTree Maker to space them even smaller now to make it snap more.
